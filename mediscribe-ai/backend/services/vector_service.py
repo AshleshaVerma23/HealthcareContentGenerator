@@ -12,7 +12,6 @@ from chromadb.utils import embedding_functions
 
 from config import VECTOR_DB_PATH, VECTOR_DB_COLLECTION, RETRIEVAL_TOP_K
 
-# ChromaDB default uses ONNX/all-MiniLM-L6-v2 - no sentence-transformers needed
 DEFAULT_EF = embedding_functions.DefaultEmbeddingFunction()
 
 

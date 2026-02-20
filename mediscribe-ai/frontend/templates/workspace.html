@@ -23,7 +23,17 @@
     <!-- Navbar -->
     <nav class="bg-[#F8FAFC] border-b border-[#E2E8F0]">
         <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="/" class="text-xl font-semibold text-[#0F172A]">MediScribe AI</a>
+            <a href="/" class="flex items-center gap-2 group">
+    <div class="w-9 h-9 rounded-xl bg-[#2563EB] flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+        </svg>
+    </div>
+    <span class="text-xl font-semibold text-[#0F172A]">
+        MediScribe <span class="text-[#2563EB]">AI</span>
+    </span>
+</a>
+
             <div class="flex items-center gap-6">
                 <a href="/" class="text-[#0F172A] hover:text-[#2563EB] transition-colors text-sm">Home</a>
                 <a href="/about" class="text-[#0F172A] hover:text-[#2563EB] transition-colors text-sm">About</a>
@@ -34,9 +44,13 @@
     <!-- Workspace -->
     <main class="flex-1 flex flex-col items-center justify-center px-6 py-12">
         <div class="w-full max-w-3xl">
-            <h2 class="text-xl font-semibold text-[#0F172A] mb-6 text-center">Generate Clinical Summary</h2>
+            <h2 class="text-2xl font-semibold text-[#0F172A] mb-8 text-center">Generate Clinical Summary</h2>
             
             <div class="relative">
+                <p class="text-sm text-[#64748B] text-center mb-6">
+    Enter structured patient data below to generate a clinical-grade summary.
+</p>
+
                 <textarea
                     id="patientInput"
                     rows="12"

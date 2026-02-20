@@ -23,7 +23,17 @@
     <!-- Navbar -->
     <nav class="fixed top-0 left-0 right-0 z-50 bg-[#F8FAFC] border-b border-[#E2E8F0]">
         <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="/" class="text-xl font-semibold text-[#0F172A]">MediScribe AI</a>
+            <a href="/" class="flex items-center gap-2 group">
+    <div class="w-9 h-9 rounded-xl bg-[#2563EB] flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+        </svg>
+    </div>
+    <span class="text-xl font-semibold text-[#0F172A]">
+        MediScribe <span class="text-[#2563EB]">AI</span>
+    </span>
+</a>
+
             <div class="flex items-center gap-8">
                 <a href="/" class="text-[#0F172A] hover:text-[#2563EB] transition-colors">Home</a>
                 <a href="/about" class="text-[#0F172A] hover:text-[#2563EB] transition-colors">About</a>
@@ -46,33 +56,49 @@
                     Generate Summary
                 </a>
             </div>
-            <div class="flex-1 min-h-[280px] flex items-center justify-center bg-[#E2E8F0] rounded-lg border border-[#CBD5E1]">
-                <span class="text-[#64748B] text-sm">Medical illustration placeholder</span>
-            </div>
+            <div class="flex-1 relative">
+    <div class="absolute -inset-4 bg-[#2563EB]/10 blur-2xl rounded-2xl"></div>
+    <div class="relative bg-white rounded-2xl shadow-xl border border-[#E2E8F0] overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1581595219315-a187dd40c322?q=80&w=1200&auto=format&fit=crop"    
+             alt="Healthcare AI"
+             class="w-full h-[380px] object-cover">
+    </div>
+</div>
+
         </div>
     </section>
 
     <!-- Infinite Scroll Slider -->
-    <section class="py-12 overflow-hidden">
-        <div class="relative">
-            <div class="flex animate-scroll">
-                <div class="flex gap-6 shrink-0">
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                </div>
-                <div class="flex gap-6 shrink-0 ml-6">
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                    <div class="w-48 h-32 bg-[#E2E8F0] rounded-lg border border-[#CBD5E1] shrink-0"></div>
-                </div>
+    <section class="py-16 bg-white border-t border-[#E2E8F0]">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-2xl font-semibold mb-10 text-center">
+            Intelligent Healthcare Documentation
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-6 rounded-2xl border border-[#E2E8F0] hover:shadow-lg transition-shadow">
+                <h3 class="font-semibold text-lg mb-3 text-[#2563EB]">Clinical Accuracy</h3>
+                <p class="text-sm text-[#64748B]">
+                    Generate medically structured summaries with professional terminology.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-[#E2E8F0] hover:shadow-lg transition-shadow">
+                <h3 class="font-semibold text-lg mb-3 text-[#2563EB]">Time Efficiency</h3>
+                <p class="text-sm text-[#64748B]">
+                    Reduce documentation time with AI-powered generation.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-[#E2E8F0] hover:shadow-lg transition-shadow">
+                <h3 class="font-semibold text-lg mb-3 text-[#2563EB]">Secure Processing</h3>
+                <p class="text-sm text-[#64748B]">
+                    Designed with privacy-focused architecture for healthcare workflows.
+                </p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
     <!-- Footer -->
     <footer class="border-t border-[#E2E8F0] py-6 mt-20">

@@ -9,11 +9,11 @@ from pathlib import Path
 from flask import Flask, render_template, send_from_directory
 from flask_cors import CORS
 from dotenv import load_dotenv
-
+load_dotenv()
 from routes.store import store_bp
 from routes.generate import generate_bp
 
-# Load .env from backend directory
+
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
 app = Flask(
@@ -23,7 +23,7 @@ app = Flask(
 )
 CORS(app)
 
-# Register API blueprints
+
 app.register_blueprint(store_bp, url_prefix="/api")
 app.register_blueprint(generate_bp, url_prefix="/api")
 
@@ -56,4 +56,5 @@ def assets(filename):
 
 
 if __name__ == "__main__":
+    print(app.url_map)
     app.run(debug=True, port=5000)

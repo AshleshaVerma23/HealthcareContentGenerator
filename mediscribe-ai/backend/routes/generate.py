@@ -31,16 +31,16 @@ def generate():
         }), 400
     
     try:
-        # Step 1: Store in vector database (mandatory workflow)
+        
         store_patient_data(patient_input)
         
-        # Step 2: Retrieve from vector database
+        
         retrieved_text = retrieve_patient_data(query=patient_input)
         
         if not retrieved_text:
-            retrieved_text = patient_input  # Fallback if DB empty (first run)
+            retrieved_text = patient_input  
         
-        # Step 3: Generate summary via Gemini
+        
         summary = generate_summary(retrieved_text)
         
         return jsonify({
